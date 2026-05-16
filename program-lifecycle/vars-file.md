@@ -7,10 +7,10 @@ status: normative
 # .vars File Format
 
 A **`.vars` file** is the end-user configuration file for a Loci application. It supplies
-values for variables declared by [[rule-system/default-rule|default]] and
-[[rule-system/optional-rule|optional]] rules, overriding defaults and enabling optional
+values for variables declared by [default](../rule-system/default-rule.md) and
+[optional](../rule-system/optional-rule.md) rules, overriding defaults and enabling optional
 code paths without recompiling. The file is loaded at startup by
-[[program-lifecycle/read-vars|read_vars]].
+[read_vars](./read-vars.md).
 
 ## Basic Syntax
 
@@ -106,5 +106,5 @@ plot_freq:    5
 
 ---
 
-*See also:* [[program-lifecycle/read-vars|read_vars]],
-[[rule-system/default-rule|Default Rule]], [[rule-system/optional-rule|Optional Rule]]
+*See also:* [read_vars](./read-vars.md),
+[Default Rule](../rule-system/default-rule.md), [Optional Rule](../rule-system/optional-rule.md)

@@ -6,7 +6,7 @@ status: normative
 
 # read_vars
 
-**`read_vars(varsFile, rdb)`** is a method of [[program-lifecycle/fact-db|fact_db]]
+**`read_vars(varsFile, rdb)`** is a method of [fact_db](./fact-db.md)
 that parses a `.vars` file and populates the fact database with the parameter values it
 contains. The `.vars` file is a brace-delimited list of variable assignments provided
 by the end user to configure the simulation without modifying or recompiling source
@@ -29,7 +29,7 @@ code.
 ## Processing Sequence
 
 1. `read_vars` consults the `rule_db` to identify all variables declared by
-   [[rule-system/default-rule|default]] and [[rule-system/optional-rule|optional]] rules,
+   [default](../rule-system/default-rule.md) and [optional](../rule-system/optional-rule.md) rules,
    establishing the set of known variable names and their types.
 2. Variables declared by `default` rules are initialised to their default values and
    registered in the fact database.
@@ -47,6 +47,6 @@ code.
 
 ---
 
-*See also:* [[program-lifecycle/vars-file|.vars File Format]],
-[[program-lifecycle/fact-db|fact_db]],
-[[rule-system/default-rule|Default Rule]], [[rule-system/optional-rule|Optional Rule]]
+*See also:* [.vars File Format](./vars-file.md),
+[fact_db](./fact-db.md),
+[Default Rule](../rule-system/default-rule.md), [Optional Rule](../rule-system/optional-rule.md)

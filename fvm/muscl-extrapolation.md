@@ -67,7 +67,7 @@ positive-definite quantities such as pressure or density).
 Using `lefts(X)` / `rights(X)` requires that the following are computable for
 `X`:
 - `grads(X)` (cell-centre gradient) — which in turn requires `X_f` at boundary
-  faces (see [[fvm/gradients|Spatial Gradients]])
+  faces (see [Spatial Gradients](./gradients.md))
 - `limiters(X)` (monotone limiter)
 - `cellcenter` (computed automatically by the `fvm` module)
 
@@ -82,5 +82,5 @@ $rule pointwise(rho_left, rho_right <- lefts(rho), rights(rho)) {
 
 ---
 
-*See also:* [[fvm/gradients|Spatial Gradients]],
-[[fvm/grid-metrics|Grid Metrics]]
+*See also:* [Spatial Gradients](./gradients.md),
+[Grid Metrics](./grid-metrics.md)

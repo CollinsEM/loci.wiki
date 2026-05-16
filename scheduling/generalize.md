@@ -8,11 +8,11 @@ audience: both
 # generalize
 
 **Generalize** is a scheduler-internal operation, inserted automatically into the
-execution schedule, that unifies the output of a [[rule-system/build-rule|build rule]]
+execution schedule, that unifies the output of a [build rule](../rule-system/build-rule.md)
 (`u{n=0}`) with the loop variable (`u{n}`) for the first iteration of an
-[[rule-system/iterative-loop|iterative loop]]. After the first iteration, `u{n}` is
+[iterative loop](../rule-system/iterative-loop.md). After the first iteration, `u{n}` is
 set to the value computed for `u{n+1}` by the preceding
-[[rule-system/advance-rule|advance rule]].
+[advance rule](../rule-system/advance-rule.md).
 
 ## Transparency
 
@@ -22,5 +22,5 @@ belong to the Loci Runtime Specification.
 
 ---
 
-*See also:* [[scheduling/promote|promote]], [[rule-system/build-rule|Build Rule]],
-[[rule-system/iterative-loop|Iterative Loop]]
+*See also:* [promote](./promote.md), [Build Rule](../rule-system/build-rule.md),
+[Iterative Loop](../rule-system/iterative-loop.md)

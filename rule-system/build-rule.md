@@ -7,7 +7,7 @@ status: normative
 # Build Rule
 
 A **build rule** establishes the initial value of an iterated variable — the value at
-the first iteration of an [[rule-system/iterative-loop|iterative loop]]. A build rule
+the first iteration of an [iterative loop](./iterative-loop.md). A build rule
 is identified by having an output variable annotated with an `=` operator in the
 time-level specification: `varName{n=0}`.
 
@@ -33,6 +33,6 @@ of storage.
 
 ---
 
-*See also:* [[rule-system/advance-rule|Advance Rule]],
-[[rule-system/collapse-rule|Collapse Rule]],
-[[rule-system/iterative-loop|Iterative Loop]]
+*See also:* [Advance Rule](./advance-rule.md),
+[Collapse Rule](./collapse-rule.md),
+[Iterative Loop](./iterative-loop.md)

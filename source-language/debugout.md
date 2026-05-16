@@ -25,4 +25,4 @@ $[Once] {
 
 ---
 
-*See also:* [[source-language/dollar-once|$[Once]]]
+*See also:* [$[Once](./dollar-once.md)]

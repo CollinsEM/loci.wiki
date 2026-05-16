@@ -68,5 +68,5 @@ cout << "Loci version: " << Loci::version() << endl ;
 
 ---
 
-*See also:* [[program-lifecycle/rule-db|rule_db]], [[program-lifecycle/fact-db|fact_db]],
-[[program-lifecycle/make-query|Loci::makeQuery]]
+*See also:* [rule_db](./rule-db.md), [fact_db](./fact-db.md),
+[Loci::makeQuery](./make-query.md)

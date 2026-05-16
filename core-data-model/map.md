@@ -6,8 +6,8 @@ status: normative
 
 # Map
 
-A **Map** is a [[core-data-model/relation|Relation]] whose codomain is a single
-[[core-data-model/entity|Entity]] identifier. Maps encode one-to-one or many-to-one
+A **Map** is a [Relation](./relation.md) whose codomain is a single
+[Entity](./entity.md) identifier. Maps encode one-to-one or many-to-one
 structural (topological) relationships between entities.
 
 ## Kernel Access Syntax
@@ -29,5 +29,5 @@ accesses the pressure of the left cell.
 
 ---
 
-*See also:* [[core-data-model/multi-map|multiMap]], [[core-data-model/map-vec|MapVec]],
-[[core-data-model/relation|Relation]]
+*See also:* [multiMap](./multi-map.md), [MapVec](./map-vec.md),
+[Relation](./relation.md)

@@ -10,12 +10,12 @@ status: normative
 rules whose purpose is to produce observable effects (file I/O, stdout diagnostics,
 plot file generation) rather than to contribute to the primary computation. `OUTPUT`
 rules are scheduled normally: they execute whenever their declared inputs are satisfied
-and any [[rule-system/conditional|conditional]] clause evaluates to true.
+and any [conditional](./conditional.md) clause evaluates to true.
 
 ## Automatic Scheduling in Loops
 
 Because `OUTPUT` is automatically requested within every active
-[[rule-system/iterative-loop|iterative loop]], rules producing it will execute every
+[iterative loop](./iterative-loop.md), rules producing it will execute every
 iteration unless explicitly gated by a conditional. This is the standard mechanism for
 periodic I/O: a conditional param computed each iteration determines whether the output
 operation is triggered.
@@ -41,6 +41,6 @@ Note: `$$n` (the iteration counter param) is accessed without `*` in the compute
 
 ---
 
-*See also:* [[rule-system/conditional|Conditional]],
-[[rule-system/iterative-loop|Iterative Loop]],
-[[rule-system/prelude-block|Prelude Block]]
+*See also:* [Conditional](./conditional.md),
+[Iterative Loop](./iterative-loop.md),
+[Prelude Block](./prelude-block.md)

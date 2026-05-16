@@ -48,6 +48,6 @@ schemes and in verification diagnostics.
 
 ---
 
-*See also:* [[fvm/grid-metrics|Grid Metrics]],
-[[fvm/gradients|Spatial Gradients]],
-[[rule-system/output|OUTPUT]]
+*See also:* [Grid Metrics](./grid-metrics.md),
+[Spatial Gradients](./gradients.md),
+[OUTPUT](../rule-system/output.md)

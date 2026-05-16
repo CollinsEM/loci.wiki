@@ -80,7 +80,7 @@ Call `createLowerUpper` before `makeQuery` whenever the `fvm` module is used.
 
 ---
 
-*See also:* [[fvm/overview|FVM Module Overview]],
-[[fvm/grid-metrics|Grid Metrics]],
-[[program-lifecycle/vars-file|.vars File Format]],
-[[core-data-model/multi-map|multiMap]]
+*See also:* [FVM Module Overview](./overview.md),
+[Grid Metrics](./grid-metrics.md),
+[.vars File Format](../program-lifecycle/vars-file.md),
+[multiMap](../core-data-model/multi-map.md)

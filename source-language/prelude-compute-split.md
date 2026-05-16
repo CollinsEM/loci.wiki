@@ -14,11 +14,11 @@ Operates on *containers* rather than individual entity values. Executed **once**
 the entire rule invocation, before the per-entity loop begins. Used for operations that
 configure containers prior to value computation:
 
-- Setting array dimensions on [[core-data-model/store-vec|storeVec]] or
-  [[core-data-model/store-mat|storeMat]] outputs via `setVecSize()`.
+- Setting array dimensions on [storeVec](../core-data-model/store-vec.md) or
+  [storeMat](../core-data-model/store-mat.md) outputs via `setVecSize()`.
 - Performing file I/O on whole containers.
 
-[[core-data-model/param|Param]] values are accessed via `*$paramName` within a prelude
+[Param](../core-data-model/param.md) values are accessed via `*$paramName` within a prelude
 block.
 
 ## compute `{ }`
@@ -52,5 +52,5 @@ on all processes before the compute block begins execution.
 
 ---
 
-*See also:* [[rule-system/prelude-block|Prelude Block]],
-[[core-data-model/store-vec|storeVec]], [[core-data-model/param|param]]
+*See also:* [Prelude Block](../rule-system/prelude-block.md),
+[storeVec](../core-data-model/store-vec.md), [param](../core-data-model/param.md)

@@ -23,7 +23,7 @@ if(!Loci::makeQuery(rdb, facts, "solution")) {
 - Treats the current contents of the `fact_db` as existential facts. Treats the current
   contents of the `rule_db` as the complete universe of available rules.
 - Performs the full schedule construction sequence described in the
-  [[scheduling/scheduler|scheduler]] entry: graph deduction, domain refinement, loop
+  [scheduler](../scheduling/scheduler.md) entry: graph deduction, domain refinement, loop
   structure recognition, and schedule generation.
 - Distributes and executes the schedule across all available processes.
 - Returns `true` if the queried variable was successfully computed; `false` if the
@@ -90,6 +90,6 @@ if(!Loci::makeQuery(rdb, facts, "solution")) {
 
 ---
 
-*See also:* [[scheduling/scheduler|Scheduler]], [[program-lifecycle/rule-db|rule_db]],
-[[program-lifecycle/fact-db|fact_db]],
-[[principles/static-schedule|Static Schedule Principle]]
+*See also:* [Scheduler](../scheduling/scheduler.md), [rule_db](./rule-db.md),
+[fact_db](./fact-db.md),
+[Static Schedule Principle](../principles/static-schedule.md)

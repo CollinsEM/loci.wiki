@@ -91,6 +91,6 @@ $rule pointwise(Y <- EulerIntegrate(X,Y)),
 
 ---
 
-*See also:* [[rule-system/rule|Rule]], [[rule-system/pointwise-rule|Pointwise Rule]],
-[[rule-system/unit-rule|Unit Rule]], [[rule-system/apply-rule|Apply Rule]],
-[[scheduling/scheduler|Scheduler]]
+*See also:* [Rule](./rule.md), [Pointwise Rule](./pointwise-rule.md),
+[Unit Rule](./unit-rule.md), [Apply Rule](./apply-rule.md),
+[Scheduler](../scheduling/scheduler.md)

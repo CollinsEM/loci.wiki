@@ -6,8 +6,8 @@ status: normative
 
 # multiMap
 
-A **multiMap** is a [[core-data-model/relation|Relation]] whose codomain is a
-variable-length sequence of [[core-data-model/entity|Entity]] identifiers. multiMaps
+A **multiMap** is a [Relation](./relation.md) whose codomain is a
+variable-length sequence of [Entity](./entity.md) identifiers. multiMaps
 encode one-to-many structural relationships (e.g., from a face to all of its bounding
 nodes; from a cell to all of its faces).
 
@@ -30,4 +30,4 @@ executing over faces.
 
 ---
 
-*See also:* [[core-data-model/map|Map]], [[core-data-model/map-vec|MapVec]]
+*See also:* [Map](./map.md), [MapVec](./map-vec.md)

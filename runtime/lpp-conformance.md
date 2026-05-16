@@ -17,7 +17,7 @@ For each `$rule ruleType(outputs <- inputs), ...` declaration, a conforming
 preprocessor must generate:
 
 1. A C++ class inheriting from the appropriate base class (see
-   [[runtime/rule-class-interface|Rule Class Interface]]).
+   [Rule Class Interface](./rule-class-interface.md)).
 2. A constructor that calls `name_store`, `input`, `output`, `constraint`, and
    `conditional` for every variable and clause present in the rule signature.
 3. A `calculate(Entity e)` method containing the compute-block body for per-entity
@@ -93,6 +93,6 @@ Rule options affect code generation:
 
 ---
 
-*See also:* [[source-language/lpp|lpp (application view)]],
-[[runtime/rule-class-interface|Rule Class Interface]],
-[[runtime/rule-registration|Rule Registration]]
+*See also:* [lpp (application view)](../source-language/lpp.md),
+[Rule Class Interface](./rule-class-interface.md),
+[Rule Registration](./rule-registration.md)

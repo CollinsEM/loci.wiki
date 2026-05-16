@@ -85,7 +85,7 @@ screen writes) inside an iteration. A conforming scheduler must:
   add it to the iteration's search requests.
 
 Rules targeting `OUTPUT` execute unconditionally every advance step unless guarded
-by a [[rule-system/conditional|conditional]] variable.
+by a [conditional](../rule-system/conditional.md) variable.
 
 ## Parallel Schedule Generation
 
@@ -113,8 +113,8 @@ execution engine.
 
 ---
 
-*See also:* [[scheduling/scheduler|Scheduler (application view)]],
-[[scheduling/dependency-graph|Dependency Graph]],
-[[scheduling/promote|promote]], [[scheduling/generalize|generalize]],
-[[rule-system/iterative-loop|Iterative Loop]],
-[[distributed-execution/halo-exchange|Halo Exchange]]
+*See also:* [Scheduler (application view)](../scheduling/scheduler.md),
+[Dependency Graph](../scheduling/dependency-graph.md),
+[promote](../scheduling/promote.md), [generalize](../scheduling/generalize.md),
+[Iterative Loop](../rule-system/iterative-loop.md),
+[Halo Exchange](../distributed-execution/halo-exchange.md)

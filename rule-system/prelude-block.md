@@ -13,8 +13,8 @@ entities.
 
 ## Primary Uses
 
-- Calling `setVecSize()` on [[core-data-model/store-vec|storeVec]] or
-  [[core-data-model/store-mat|storeMat]] outputs to set their per-entity array
+- Calling `setVecSize()` on [storeVec](../core-data-model/store-vec.md) or
+  [storeMat](../core-data-model/store-mat.md) outputs to set their per-entity array
   dimensions before values are written.
 - Performing file I/O operations that act on entire containers (e.g., writing an HDF5
   file), where the `$var.Rep()` container representation is required rather than
@@ -22,7 +22,7 @@ entities.
 
 ## Param Access Syntax
 
-Within a prelude block, accessing a [[core-data-model/param|param]] variable requires
+Within a prelude block, accessing a [param](../core-data-model/param.md) variable requires
 the `*$paramName` dereference syntax. This syntax is **exclusive** to the prelude
 block; within the `compute` block, params are accessed as `$paramName` like any other
 variable in the rule signature.
@@ -50,6 +50,6 @@ on all processes before the compute block begins execution.
 
 ---
 
-*See also:* [[core-data-model/store-vec|storeVec]], [[core-data-model/store-mat|storeMat]],
-[[source-language/prelude-compute-split|Prelude / Compute Split]],
-[[core-data-model/param|param]]
+*See also:* [storeVec](../core-data-model/store-vec.md), [storeMat](../core-data-model/store-mat.md),
+[Prelude / Compute Split](../source-language/prelude-compute-split.md),
+[param](../core-data-model/param.md)

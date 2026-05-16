@@ -18,18 +18,18 @@ $rule pointwise(u{n+1} <- u{n}, dt{n}, R{n}) {
 }
 ```
 
-Note: `dt{n}` is a [[core-data-model/param|param]] accessed as `$dt{n}` in the compute
+Note: `dt{n}` is a [param](../core-data-model/param.md) accessed as `$dt{n}` in the compute
 block — no dereference operator needed.
 
 ## Role in the Iterative Loop
 
-The advance rule is the body of the [[rule-system/iterative-loop|iterative loop]]. It
-fires every iteration until the [[rule-system/conditional|conditional]] variable
-associated with the paired [[rule-system/collapse-rule|collapse rule]] evaluates to
+The advance rule is the body of the [iterative loop](./iterative-loop.md). It
+fires every iteration until the [conditional](./conditional.md) variable
+associated with the paired [collapse rule](./collapse-rule.md) evaluates to
 true, at which point the collapse rule fires and the loop terminates.
 
 ---
 
-*See also:* [[rule-system/build-rule|Build Rule]],
-[[rule-system/collapse-rule|Collapse Rule]],
-[[rule-system/iterative-loop|Iterative Loop]]
+*See also:* [Build Rule](./build-rule.md),
+[Collapse Rule](./collapse-rule.md),
+[Iterative Loop](./iterative-loop.md)

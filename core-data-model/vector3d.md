@@ -9,7 +9,7 @@ status: normative
 **`vector3d<T>`** is a three-component mathematical vector with members `x`, `y`, `z`
 of type `T`. It is a first-class Loci value type usable in any container and supports
 full HDF5 I/O and MPI communication via a predefined `IDENTITY_CONVERTER`
-[[core-data-model/data-schema-traits|data_schema_traits]] specialisation.
+[data_schema_traits](./data-schema-traits.md) specialisation.
 
 In FVM solvers `T` is almost always `double`, and the alias `vect3d` (defined as
 `Loci::vector3d<double>`) is used throughout the FVM module.
@@ -87,5 +87,5 @@ tensor3d<T> product(const tensor3d<T> &t1, const tensor3d<T> &t2) ; // matrix-ma
 
 ---
 
-*See also:* [[core-data-model/vector2d|vector2d]], [[core-data-model/array|Array]],
-[[core-data-model/store|store]], [[core-data-model/data-schema-traits|data_schema_traits]]
+*See also:* [vector2d](./vector2d.md), [Array](./array.md),
+[store](./store.md), [data_schema_traits](./data-schema-traits.md)

@@ -21,7 +21,7 @@ code in `main()` executes.
 ## Usage
 
 `global_rule_list` is passed to `rdb.add_rules()` to populate the
-[[program-lifecycle/rule-db|rule_db]]:
+[rule_db](./rule-db.md):
 
 ```cpp
 rule_db rdb ;
@@ -30,4 +30,4 @@ rdb.add_rules(global_rule_list) ;
 
 ---
 
-*See also:* [[program-lifecycle/rule-db|rule_db]], [[source-language/dollar-rule|$rule]]
+*See also:* [rule_db](./rule-db.md), [$rule](../source-language/dollar-rule.md)

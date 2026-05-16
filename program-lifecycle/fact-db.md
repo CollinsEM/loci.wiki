@@ -23,7 +23,7 @@ the `.vars` file remain absent. The `rule_db` must be fully populated before
 
 **`facts.get_allocation(n)`** — Allocates `n` fresh entity identifiers guaranteed to be
 unique within this fact database. Returns an EntitySet of the newly allocated entities.
-See [[program-lifecycle/get-allocation|get_allocation]].
+See [get_allocation](./get-allocation.md).
 
 **`facts.create_fact("name", container)`** — Inserts a named Loci container (`store`,
 `Map`, `constraint`, etc.) into the fact database under the given name, making it
@@ -101,7 +101,7 @@ derived Relations are added by rule execution.
 
 ---
 
-*See also:* [[program-lifecycle/get-allocation|get_allocation]],
-[[program-lifecycle/read-vars|read_vars]],
-[[program-lifecycle/hdf5-io|HDF5 I/O]],
-[[program-lifecycle/make-query|Loci::makeQuery]]
+*See also:* [get_allocation](./get-allocation.md),
+[read_vars](./read-vars.md),
+[HDF5 I/O](./hdf5-io.md),
+[Loci::makeQuery](./make-query.md)

@@ -23,5 +23,5 @@ semantics.
 
 ---
 
-*See also:* [[source-language/dollar-rule|$rule syntax]],
-[[source-language/dollar-type|$type declaration]]
+*See also:* [$rule syntax](./dollar-rule.md),
+[$type declaration](./dollar-type.md)

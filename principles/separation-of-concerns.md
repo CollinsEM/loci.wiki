@@ -37,4 +37,4 @@ This principle shapes the structure of the specification itself:
 
 ---
 
-*See also:* [[principles/parallelism-transparency|Parallelism Transparency]]
+*See also:* [Parallelism Transparency](./parallelism-transparency.md)

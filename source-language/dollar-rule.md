@@ -7,7 +7,7 @@ status: normative
 # $rule Syntax
 
 The **`$rule`** directive is the primary source-language construct by which an
-application developer declares a [[rule-system/rule|Rule]]. It specifies the rule's
+application developer declares a [Rule](../rule-system/rule.md). It specifies the rule's
 type, signature (inputs, outputs, constraints, conditionals), and kernel body.
 
 ## General Syntax
@@ -50,5 +50,5 @@ constraints, conditionals, operator) must be faithfully communicated to the sche
 
 ---
 
-*See also:* [[rule-system/rule|Rule]], [[source-language/dollar-type|$type declaration]],
-[[rule-system/prelude-block|Prelude Block]]
+*See also:* [Rule](../rule-system/rule.md), [$type declaration](./dollar-type.md),
+[Prelude Block](../rule-system/prelude-block.md)

@@ -6,7 +6,7 @@ status: normative
 
 # Relation
 
-A **Relation** is a typed mapping from an [[core-data-model/entity-set|EntitySet]]
+A **Relation** is a typed mapping from an [EntitySet](./entity-set.md)
 (its *domain*) to values of a specified type (its *codomain*). Relations are the sole
 mechanism through which all simulation state, mesh structure, parameters, and control
 information are represented in Loci.
@@ -28,7 +28,7 @@ information are represented in Loci.
 ## Type Registration
 
 Any type `T` used as the value type of a Loci relation must be registered with the
-runtime via the [[core-data-model/data-schema-traits|data_schema_traits]] mechanism
+runtime via the [data_schema_traits](./data-schema-traits.md) mechanism
 so that the runtime can serialise and communicate values of that type.
 
 ## Formal Definition
@@ -38,6 +38,6 @@ $R : D \to T$.
 
 ---
 
-*See also:* [[core-data-model/store|store]], [[core-data-model/param|param]],
-[[core-data-model/map|Map]], [[core-data-model/constraint|constraint]],
-[[core-data-model/data-schema-traits|data_schema_traits]]
+*See also:* [store](./store.md), [param](./param.md),
+[Map](./map.md), [constraint](./constraint.md),
+[data_schema_traits](./data-schema-traits.md)

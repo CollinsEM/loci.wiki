@@ -78,6 +78,6 @@ The number of iteration steps for iterative methods is `gradSteps`.
 
 ---
 
-*See also:* [[fvm/grid-metrics|Grid Metrics]],
-[[fvm/muscl-extrapolation|MUSCL Extrapolation]],
-[[core-data-model/vector3d|vector3d\<T\>]]
+*See also:* [Grid Metrics](./grid-metrics.md),
+[MUSCL Extrapolation](./muscl-extrapolation.md),
+[vector3d\<T\>](../core-data-model/vector3d.md)

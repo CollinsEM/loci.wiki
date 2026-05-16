@@ -6,11 +6,11 @@ status: normative
 
 # storeMat
 
-A **storeMat** is a [[core-data-model/relation|Relation]] in which each entity maps to a
+A **storeMat** is a [Relation](./relation.md) in which each entity maps to a
 two-dimensional **square** matrix of values of element type `T`. The matrix dimension `n`
 is uniform across all entities in the domain and is set at runtime via `setVecSize(n)`,
 which allocates `n×n` elements per entity. `setVecSize` must be called before any values
-are written, typically in a [[rule-system/prelude-block|prelude block]].
+are written, typically in a [prelude block](../rule-system/prelude-block.md).
 
 Data is stored internally as a flat per-entity array of `n*n` elements. A `Mat<T>`
 flyweight object constructed from each entity's data block provides 2-D accessor
@@ -53,11 +53,11 @@ prelude {
 ## Primary Use Case
 
 Per-entity Jacobian matrices whose dimension is determined at runtime, typically paired
-with a [[core-data-model/store-vec|storeVec]] holding the corresponding state or residual
+with a [storeVec](./store-vec.md) holding the corresponding state or residual
 vector. Also used for the diagonal, lower, and upper block matrices in the PETSc blocked
 linear solver (`X_D`, `X_L`, `X_U`).
 
 ---
 
-*See also:* [[core-data-model/store-vec|storeVec]], [[core-data-model/store|store]],
-[[rule-system/prelude-block|Prelude Block]], [[core-data-model/relation|Relation]]
+*See also:* [storeVec](./store-vec.md), [store](./store.md),
+[Prelude Block](../rule-system/prelude-block.md), [Relation](./relation.md)

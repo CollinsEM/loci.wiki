@@ -8,7 +8,7 @@ status: normative
 
 The **`$include`** directive inserts the contents of a named Loci header file (`.lh`)
 into the current translation unit, analogous to the C/C++ `#include` directive. `.lh`
-files typically contain only [[source-language/dollar-type|$type]] declarations and
+files typically contain only [$type](./dollar-type.md) declarations and
 are the standard mechanism for sharing type information across multiple `.loci` source
 files.
 
@@ -31,5 +31,5 @@ $include "header.lh"
 
 ---
 
-*See also:* [[source-language/dollar-type|$type declaration]],
-[[source-language/dollar-rule|$rule syntax]]
+*See also:* [$type declaration](./dollar-type.md),
+[$rule syntax](./dollar-rule.md)

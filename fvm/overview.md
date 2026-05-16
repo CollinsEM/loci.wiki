@@ -60,16 +60,16 @@ Loci::Finalize() ;
 
 ## Module Pages
 
-- [[fvm/mesh-topology|Mesh Topology]]
-- [[fvm/grid-metrics|Grid Metrics]]
-- [[fvm/gradients|Spatial Gradients]]
-- [[fvm/muscl-extrapolation|MUSCL Extrapolation]]
-- [[fvm/nodal-interpolation|Nodal Interpolation]]
-- [[fvm/norms-integrations|Norms and Surface Integrations]]
-- [[fvm/petsc-solvers|PETSc Linear Solvers]]
+- [Mesh Topology](./mesh-topology.md)
+- [Grid Metrics](./grid-metrics.md)
+- [Spatial Gradients](./gradients.md)
+- [MUSCL Extrapolation](./muscl-extrapolation.md)
+- [Nodal Interpolation](./nodal-interpolation.md)
+- [Norms and Surface Integrations](./norms-integrations.md)
+- [PETSc Linear Solvers](./petsc-solvers.md)
 
 ---
 
-*See also:* [[program-lifecycle/load-module|Loci::load_module]],
-[[program-lifecycle/fact-db|fact_db]],
-[[program-lifecycle/make-query|Loci::makeQuery]]
+*See also:* [Loci::load_module](../program-lifecycle/load-module.md),
+[fact_db](../program-lifecycle/fact-db.md),
+[Loci::makeQuery](../program-lifecycle/make-query.md)

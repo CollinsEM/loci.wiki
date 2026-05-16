@@ -58,7 +58,7 @@ Loci::readContainer(file_id, "motionState", container.Rep(), readSet) ;
 
 ## Canonical Write Pattern
 
-HDF5 I/O must occur in a [[rule-system/prelude-block|prelude block]] because it
+HDF5 I/O must occur in a [prelude block](../rule-system/prelude-block.md) because it
 involves collective MPI operations that cannot be interleaved with the per-entity
 kernel loop. The rule must carry `option(disable_threading)` to prevent Loci from
 parallelising the prelude itself:
@@ -146,6 +146,6 @@ serial contexts `facts` may be omitted (overloads without it exist).
 
 ---
 
-*See also:* [[rule-system/prelude-block|Prelude Block]],
-[[rule-system/output|OUTPUT]], [[program-lifecycle/fact-db|fact_db]],
-[[program-lifecycle/init-finalize|Loci::Init / Loci::Finalize]]
+*See also:* [Prelude Block](../rule-system/prelude-block.md),
+[OUTPUT](../rule-system/output.md), [fact_db](./fact-db.md),
+[Loci::Init / Loci::Finalize](./init-finalize.md)

@@ -6,7 +6,7 @@ status: normative
 
 # store
 
-A **store** is a [[core-data-model/relation|Relation]] whose codomain is a scalar or
+A **store** is a [Relation](./relation.md) whose codomain is a scalar or
 structured value type `T`. Stores are the primary container for per-entity field data:
 pressure, velocity, temperature, residuals, etc.
 
@@ -29,5 +29,5 @@ Within a rule kernel, the store value for the current entity is accessed as
 
 ---
 
-*See also:* [[core-data-model/store-vec|storeVec]], [[core-data-model/store-mat|storeMat]],
-[[core-data-model/param|param]], [[core-data-model/relation|Relation]]
+*See also:* [storeVec](./store-vec.md), [storeMat](./store-mat.md),
+[param](./param.md), [Relation](./relation.md)

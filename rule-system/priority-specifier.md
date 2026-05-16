@@ -50,5 +50,5 @@ $rule pointwise(adiabatic::qdot), constraint(adiabatic_BC) {
 
 ---
 
-*See also:* [[rule-system/rule|Rule]], [[core-data-model/constraint|constraint]],
-[[scheduling/scheduler|Scheduler]]
+*See also:* [Rule](./rule.md), [constraint](../core-data-model/constraint.md),
+[Scheduler](../scheduling/scheduler.md)

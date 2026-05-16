@@ -6,8 +6,8 @@ status: normative
 
 # constraint
 
-A **constraint** is a [[core-data-model/relation|Relation]] whose value is a named
-[[core-data-model/entity-set|EntitySet]]. Constraints serve a dual role in rule heads.
+A **constraint** is a [Relation](./relation.md) whose value is a named
+[EntitySet](./entity-set.md). Constraints serve a dual role in rule heads.
 
 ## Dual Semantics
 
@@ -37,7 +37,7 @@ applied to that intersection.
 ## Special Constant
 
 `UNIVERSE` is a predefined constraint encompassing all entities, commonly used in unit
-rules whose output is a [[core-data-model/param|param]].
+rules whose output is a [param](./param.md).
 
 ## Formal Definition
 
@@ -47,4 +47,4 @@ $C \subseteq D$; abort if $C \not\subseteq D$.
 
 ---
 
-*See also:* [[core-data-model/entity-set|EntitySet]], [[scheduling/scheduler|Scheduler]]
+*See also:* [EntitySet](./entity-set.md), [Scheduler](../scheduling/scheduler.md)

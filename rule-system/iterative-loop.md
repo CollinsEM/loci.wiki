@@ -7,10 +7,10 @@ status: normative
 # Iterative Loop
 
 An **iterative loop** is a structured repetition construct in the Loci execution model,
-recognised and generated automatically by the [[scheduling/scheduler|scheduler]] from
-the [[rule-system/build-rule|build]] / [[rule-system/advance-rule|advance]] /
-[[rule-system/collapse-rule|collapse]] rule pattern. The loop repeats until the
-[[rule-system/conditional|conditional]] variable associated with the collapse rule
+recognised and generated automatically by the [scheduler](../scheduling/scheduler.md) from
+the [build](./build-rule.md) / [advance](./advance-rule.md) /
+[collapse](./collapse-rule.md) rule pattern. The loop repeats until the
+[conditional](./conditional.md) variable associated with the collapse rule
 evaluates to true.
 
 ## The Iteration Index `$$n`
@@ -63,8 +63,8 @@ the build/advance/collapse rule sets present in the rule database.
 
 ## Promote and Generalise
 
-The scheduler automatically inserts [[scheduling/promote|promote]] operations to make
-stationary variables available inside the loop and [[scheduling/generalize|generalize]]
+The scheduler automatically inserts [promote](../scheduling/promote.md) operations to make
+stationary variables available inside the loop and [generalize](../scheduling/generalize.md)
 operations to unify the build-rule output with the loop variable for the first
 iteration. These are transparent to the application developer.
 
@@ -79,6 +79,6 @@ collapse rule: solution ← Q{n},                     (fires when done)
 
 ---
 
-*See also:* [[rule-system/build-rule|Build Rule]], [[rule-system/advance-rule|Advance Rule]],
-[[rule-system/collapse-rule|Collapse Rule]], [[rule-system/conditional|Conditional]],
-[[scheduling/promote|promote]], [[scheduling/scheduler|Scheduler]]
+*See also:* [Build Rule](./build-rule.md), [Advance Rule](./advance-rule.md),
+[Collapse Rule](./collapse-rule.md), [Conditional](./conditional.md),
+[promote](../scheduling/promote.md), [Scheduler](../scheduling/scheduler.md)

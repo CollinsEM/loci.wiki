@@ -7,7 +7,7 @@ audience: runtime
 
 # C++ Rule Class Interface
 
-Every Loci `$rule` declaration is translated by [[source-language/lpp|lpp]] into a
+Every Loci `$rule` declaration is translated by [lpp](../source-language/lpp.md) into a
 C++ class that inherits from one of the rule base classes defined in `<Loci.h>`. This
 page defines the required interface for each base class as seen by both the
 preprocessor (which generates the subclass) and the runtime (which invokes it).
@@ -124,7 +124,7 @@ method returning the additive identity for the join operation.
 
 ---
 
-*See also:* [[runtime/rule-registration|Rule Registration]],
-[[source-language/lpp|lpp]],
-[[source-language/dollar-rule|$rule syntax]],
-[[rule-system/apply-rule|Apply Rule]]
+*See also:* [Rule Registration](./rule-registration.md),
+[lpp](../source-language/lpp.md),
+[$rule syntax](../source-language/dollar-rule.md),
+[Apply Rule](../rule-system/apply-rule.md)

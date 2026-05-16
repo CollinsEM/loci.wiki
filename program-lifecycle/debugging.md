@@ -125,7 +125,7 @@ dependency is identified.
 
 ---
 
-*See also:* [[source-language/debugout|Loci::debugout]],
-[[source-language/dollar-once|\$[Once]]],
-[[program-lifecycle/make-query|Loci::makeQuery]],
-[[scheduling/scheduler|Scheduler]]
+*See also:* [Loci::debugout](../source-language/debugout.md),
+[\$[Once](../source-language/dollar-once.md)],
+[Loci::makeQuery](./make-query.md),
+[Scheduler](../scheduling/scheduler.md)

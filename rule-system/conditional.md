@@ -12,15 +12,15 @@ evaluates to `true` at that iteration. Conditionals may be applied to any rule t
 
 ## Common Uses
 
-- **[[rule-system/collapse-rule|Collapse rules]]** — gating termination of an iterative
+- **[Collapse rules](./collapse-rule.md)** — gating termination of an iterative
   loop. The collapse rule fires only when the termination condition is met.
-- **[[rule-system/output|OUTPUT rules]]** — gating periodic I/O, allowing plot files
+- **[OUTPUT rules](./output.md)** — gating periodic I/O, allowing plot files
   or diagnostic output to be written only every k iterations.
 
 ## Defining the Conditional Variable
 
 The conditional variable is typically computed each iteration by a
-[[rule-system/singleton-rule|singleton rule]] that evaluates the termination or trigger
+[singleton rule](./singleton-rule.md) that evaluates the termination or trigger
 criterion:
 
 ```cpp
@@ -34,5 +34,5 @@ without `*` in the compute block.
 
 ---
 
-*See also:* [[rule-system/collapse-rule|Collapse Rule]], [[rule-system/output|OUTPUT]],
-[[rule-system/iterative-loop|Iterative Loop]], [[rule-system/singleton-rule|Singleton Rule]]
+*See also:* [Collapse Rule](./collapse-rule.md), [OUTPUT](./output.md),
+[Iterative Loop](./iterative-loop.md), [Singleton Rule](./singleton-rule.md)

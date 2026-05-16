@@ -56,9 +56,9 @@ of process count and entity distribution.
 
 Apply rules may output to either:
 
-- A **[[core-data-model/param|param]]** — global reduction; a single value is produced
+- A **[param](../core-data-model/param.md)** — global reduction; a single value is produced
   across all entities and processes.
-- A **[[core-data-model/store|store]]** — local reduction; the accumulator is per-entity.
+- A **[store](../core-data-model/store.md)** — local reduction; the accumulator is per-entity.
   When an apply rule writes to adjacent entities (e.g., `cl->residual`, `cr->residual`)
   that reside on a different process, the runtime accumulates into ghost entities and
   handles cross-process communication transparently.
@@ -91,5 +91,5 @@ $rule apply(dt <- L, nu)[Loci::Minimum] {
 
 ---
 
-*See also:* [[rule-system/unit-rule|Unit Rule]], [[rule-system/rule|Rule]],
-[[core-data-model/param|param]], [[core-data-model/store|store]]
+*See also:* [Unit Rule](./unit-rule.md), [Rule](./rule.md),
+[param](../core-data-model/param.md), [store](../core-data-model/store.md)

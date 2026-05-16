@@ -8,12 +8,12 @@ audience: both
 # Halo Exchange
 
 A **halo exchange** is a runtime communication operation in which Relation values for
-[[distributed-execution/ghost-entity|ghost entities]] are updated from their owning
+[ghost entities](./ghost-entity.md) are updated from their owning
 processes to their neighbouring processes. Halo exchanges are inserted automatically
-by the [[scheduling/scheduler|scheduler]] wherever a rule's map-chain dependencies
+by the [scheduler](../scheduling/scheduler.md) wherever a rule's map-chain dependencies
 cross process boundaries, and are entirely transparent to the application developer.
 
 ---
 
-*See also:* [[distributed-execution/ghost-entity|Ghost Entity]],
-[[scheduling/scheduler|Scheduler]]
+*See also:* [Ghost Entity](./ghost-entity.md),
+[Scheduler](../scheduling/scheduler.md)

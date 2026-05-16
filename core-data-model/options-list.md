@@ -145,8 +145,8 @@ $rule pointwise(flux <- BC_options, temperature_f, area),
 
 ---
 
-*See also:* [[program-lifecycle/vars-file|.vars File Format]],
-[[fvm/mesh-topology|FVM Mesh Topology]],
-[[core-data-model/param|param]],
-[[core-data-model/store|store]],
-[[core-data-model/data-schema-traits|data_schema_traits]]
+*See also:* [.vars File Format](../program-lifecycle/vars-file.md),
+[FVM Mesh Topology](../fvm/mesh-topology.md),
+[param](./param.md),
+[store](./store.md),
+[data_schema_traits](./data-schema-traits.md)

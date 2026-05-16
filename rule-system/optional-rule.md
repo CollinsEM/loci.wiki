@@ -6,15 +6,15 @@ status: normative
 
 # Optional Rule
 
-An **optional rule** declares a named [[core-data-model/param|param]] variable and
+An **optional rule** declares a named [param](../core-data-model/param.md) variable and
 reserves a placeholder for it in the rule database *without* assigning a value or
-registering it in the [[program-lifecycle/fact-db|fact database]]. If the variable is
+registering it in the [fact database](../program-lifecycle/fact-db.md). If the variable is
 subsequently provided by the `.vars` file (or by other means), it is registered and
 becomes available to dependent rules. If it is not provided, it remains absent.
 
 ## Transitive Pruning
 
-The consequence of absence is significant: the [[scheduling/scheduler|scheduler]] will
+The consequence of absence is significant: the [scheduler](../scheduling/scheduler.md) will
 **transitively prune** all rules whose dependency chains require the absent variable.
 This enables a single rule database to support multiple physical models.
 
@@ -32,5 +32,5 @@ would otherwise produce a viscous (Navier-Stokes) solver.
 
 ---
 
-*See also:* [[rule-system/default-rule|Default Rule]], [[core-data-model/param|param]],
-[[scheduling/scheduler|Scheduler]]
+*See also:* [Default Rule](./default-rule.md), [param](../core-data-model/param.md),
+[Scheduler](../scheduling/scheduler.md)

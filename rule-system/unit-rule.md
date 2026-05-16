@@ -6,7 +6,7 @@ status: normative
 
 # Unit Rule
 
-A **unit rule** executes *once per process* before any [[rule-system/apply-rule|apply rule]]
+A **unit rule** executes *once per process* before any [apply rule](./apply-rule.md)
 contributes to the same output variable. Its sole purpose is to initialise the output
 accumulator to the **identity value** of the chosen reduction operation — for example,
 `0` for summation or `1` for multiplication.
@@ -49,4 +49,4 @@ runtime    →  combines partial results across processes
 
 ---
 
-*See also:* [[rule-system/apply-rule|Apply Rule]], [[rule-system/rule|Rule]]
+*See also:* [Apply Rule](./apply-rule.md), [Rule](./rule.md)

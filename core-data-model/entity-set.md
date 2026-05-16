@@ -6,7 +6,7 @@ status: normative
 
 # EntitySet
 
-An **EntitySet** is a finite, unordered collection of [[core-data-model/entity|Entity]]
+An **EntitySet** is a finite, unordered collection of [Entity](./entity.md)
 identifiers with true set semantics: insertion order is not preserved and duplicates are
 silently ignored. EntitySets are the primary indexing domain for containers and maps,
 and the domain over which rules execute.
@@ -54,7 +54,7 @@ It is important to distinguish between:
 
 - **C++ variables** — ordinary `entitySet` (or `constraint`, `param`, etc.) objects
   manipulated directly in application code. They are unknown to the Loci scheduler
-  unless explicitly registered in the [[program-lifecycle/fact-db|fact database]].
+  unless explicitly registered in the [fact database](../program-lifecycle/fact-db.md).
 - **Loci facts** (named variables) — containers registered with the fact database under
   a string name, accessible to rules by that name and visible to the scheduler.
 
@@ -171,5 +171,5 @@ $U = \{ i \in \mathbb{Z} \mid \texttt{UNIVERSE\_MIN} \le i \le \texttt{UNIVERSE\
 
 ---
 
-*See also:* [[core-data-model/entity|Entity]], [[core-data-model/relation|Relation]],
-[[core-data-model/constraint|Constraint]]
+*See also:* [Entity](./entity.md), [Relation](./relation.md),
+[Constraint](./constraint.md)

@@ -52,13 +52,13 @@ tensor3d<T> S_prime = transform.rotate_tensor(S) ;
 ```
 
 `rigid_transform` has a predefined `IDENTITY_CONVERTER`
-[[core-data-model/data-schema-traits|data_schema_traits]] specialisation — it is
+[data_schema_traits](../core-data-model/data-schema-traits.md) specialisation — it is
 directly serialisable via HDF5 and MPI.
 
 ## `.vars` File Setup
 
 Periodic boundary conditions are declared in the `boundary_conditions`
-[[core-data-model/options-list|options_list]]. The VOG mesh file encodes which
+[options_list](../core-data-model/options-list.md). The VOG mesh file encodes which
 faces are periodic and what the transformation parameters are; the `.vars` file
 identifies the boundary name:
 
@@ -109,7 +109,7 @@ types.
 
 ---
 
-*See also:* [[fvm/mesh-topology|FVM Mesh Topology]],
-[[fvm/vog-format|VOG Mesh File Format]],
-[[distributed-execution/ghost-entity|Ghost Entity]],
-[[core-data-model/options-list|options_list]]
+*See also:* [FVM Mesh Topology](./mesh-topology.md),
+[VOG Mesh File Format](./vog-format.md),
+[Ghost Entity](../distributed-execution/ghost-entity.md),
+[options_list](../core-data-model/options-list.md)

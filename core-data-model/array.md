@@ -10,7 +10,7 @@ status: normative
 a first-class Loci value type: it may be used directly as the element type of any
 container (`store<Array<double,3>>`, `storeVec<Array<double,3>>`, etc.) and supports
 full HDF5 I/O and MPI communication via a predefined `IDENTITY_CONVERTER`
-[[core-data-model/data-schema-traits|data_schema_traits]] specialisation.
+[data_schema_traits](./data-schema-traits.md) specialisation.
 
 Unlike `std::array`, `Array<T,N>` provides element-wise arithmetic operators and a full
 set of mathematical functions that operate component-wise via expression templates.
@@ -74,11 +74,11 @@ $rule pointwise(cellCoords <- face2node->nodeCoords),
 
 ## Relationship to MapVec
 
-[[core-data-model/map-vec|MapVec]]`<M>` stores its entity-to-entity mapping as
+[MapVec](./map-vec.md)`<M>` stores its entity-to-entity mapping as
 `Array<int,M>` internally — `Array` is its underlying storage primitive.
 
 ---
 
-*See also:* [[core-data-model/store|store]], [[core-data-model/store-vec|storeVec]],
-[[core-data-model/map-vec|MapVec]], [[core-data-model/vector3d|vector3d]],
-[[core-data-model/data-schema-traits|data_schema_traits]]
+*See also:* [store](./store.md), [storeVec](./store-vec.md),
+[MapVec](./map-vec.md), [vector3d](./vector3d.md),
+[data_schema_traits](./data-schema-traits.md)

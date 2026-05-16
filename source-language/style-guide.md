@@ -77,5 +77,5 @@ $rule default(maxIter) {
 
 ---
 
-*See also:* [[source-language/lpp|lpp]], [[source-language/dollar-type|$type]],
-[[source-language/dollar-include|$include]], [[source-language/dollar-rule|$rule syntax]]
+*See also:* [lpp](./lpp.md), [$type](./dollar-type.md),
+[$include](./dollar-include.md), [$rule syntax](./dollar-rule.md)

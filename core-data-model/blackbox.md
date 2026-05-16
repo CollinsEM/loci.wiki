@@ -6,8 +6,8 @@ status: normative
 
 # blackbox
 
-A **blackbox** is a [[core-data-model/relation|Relation]] that functions like a
-[[core-data-model/param|param]] for the purposes of dependency tracking — it may be
+A **blackbox** is a [Relation](./relation.md) that functions like a
+[param](./param.md) for the purposes of dependency tracking — it may be
 associated with the universal entity set or any constraint-defined subset and appears
 as a declared input or output in rule bodies — but differs from a param in one
 critical respect: **the Loci runtime is explicitly prohibited from inspecting,
@@ -20,12 +20,12 @@ own communication and parallelisation strategies.
 
 ## Consequence
 
-The [[principles/parallelism-transparency|Parallelism Transparency Principle]] does
+The [Parallelism Transparency Principle](../principles/parallelism-transparency.md) does
 **not** apply to blackbox values. The application developer accepts responsibility for
 the correctness of its parallel state. Any communication of blackbox contents must be
 performed explicitly within the rule kernels that operate on it.
 
 ---
 
-*See also:* [[core-data-model/param|param]], [[core-data-model/relation|Relation]],
-[[principles/parallelism-transparency|Parallelism Transparency]]
+*See also:* [param](./param.md), [Relation](./relation.md),
+[Parallelism Transparency](../principles/parallelism-transparency.md)

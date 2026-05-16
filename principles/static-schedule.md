@@ -8,10 +8,10 @@ audience: both
 # Static Schedule Principle
 
 The execution schedule of a Loci program is constructed **statically** whenever
-[[program-lifecycle/make-query|Loci::makeQuery]] is invoked, from:
+[Loci::makeQuery](../program-lifecycle/make-query.md) is invoked, from:
 
-- the existential facts in the [[program-lifecycle/fact-db|fact database]],
-- the set of rules in the [[program-lifecycle/rule-db|rule database]], and
+- the existential facts in the [fact database](../program-lifecycle/fact-db.md),
+- the set of rules in the [rule database](../program-lifecycle/rule-db.md), and
 - the programmer-specified query variable.
 
 Once generated, the schedule does not change during execution. All data
@@ -31,10 +31,10 @@ dependencies are resolved before any rule kernel fires.
 
 ## Relationship to Other Principles
 
-The Static Schedule Principle is what makes [[principles/parallelism-transparency|Parallelism Transparency]]
+The Static Schedule Principle is what makes [Parallelism Transparency](./parallelism-transparency.md)
 possible: because all dependencies are known before execution, the runtime
 can partition and distribute work without application developer involvement.
 
 ---
 
-*See also:* [[scheduling/scheduler|Scheduler]], [[program-lifecycle/make-query|Loci::makeQuery]]
+*See also:* [Scheduler](../scheduling/scheduler.md), [Loci::makeQuery](../program-lifecycle/make-query.md)

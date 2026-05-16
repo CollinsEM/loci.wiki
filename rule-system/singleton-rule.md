@@ -6,9 +6,9 @@ status: normative
 
 # Singleton Rule
 
-A **singleton rule** computes a [[core-data-model/param|param]] value from other param
+A **singleton rule** computes a [param](../core-data-model/param.md) value from other param
 values. The kernel executes once and produces a single value deposited in the
-[[program-lifecycle/fact-db|fact database]] as a param. Because all input params are
+[fact database](../program-lifecycle/fact-db.md) as a param. Because all input params are
 fully synchronised before execution, all processes are guaranteed to produce identical
 output.
 
@@ -30,9 +30,9 @@ $rule singleton(Rgas <- cp, cv) {
 ## Common Use: OUTPUT
 
 Singleton rules are also used for `OUTPUT` — writing diagnostics or solution files each
-iteration. See [[rule-system/output|OUTPUT]].
+iteration. See [OUTPUT](./output.md).
 
 ---
 
-*See also:* [[core-data-model/param|param]], [[rule-system/pointwise-rule|Pointwise Rule]],
-[[rule-system/rule|Rule]]
+*See also:* [param](../core-data-model/param.md), [Pointwise Rule](./pointwise-rule.md),
+[Rule](./rule.md)

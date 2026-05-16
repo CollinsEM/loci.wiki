@@ -8,7 +8,7 @@ status: normative
 
 A **pointwise rule** computes an output value independently for each entity in its
 execution domain. The kernel for entity `e` may access input values at `e` or at
-entities reachable from `e` via [[core-data-model/map|Map]] chains, but does not
+entities reachable from `e` via [Map](../core-data-model/map.md) chains, but does not
 depend on values at other domain entities. Pointwise rules are trivially data-parallel.
 
 ## Example
@@ -19,7 +19,7 @@ $rule pointwise(pressure <- rho, temperature, Rgas) {
 }
 ```
 
-Here `Rgas` is a [[core-data-model/param|param]] — accessed as `$Rgas` in the compute
+Here `Rgas` is a [param](../core-data-model/param.md) — accessed as `$Rgas` in the compute
 block like any other rule input.
 
 ## Characteristics
@@ -32,5 +32,5 @@ block like any other rule input.
 
 ---
 
-*See also:* [[rule-system/singleton-rule|Singleton Rule]],
-[[rule-system/apply-rule|Apply Rule]], [[rule-system/rule|Rule]]
+*See also:* [Singleton Rule](./singleton-rule.md),
+[Apply Rule](./apply-rule.md), [Rule](./rule.md)

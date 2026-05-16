@@ -6,10 +6,10 @@ status: normative
 
 # MapVec
 
-A **MapVec** is a [[core-data-model/relation|Relation]] in which each entity maps to a
+A **MapVec** is a [Relation](./relation.md) in which each entity maps to a
 **compile-time fixed-size** array of `M` entity identifiers. `MapVec<M>` is a distinct
 template class parameterised by the integer constant `M` — it is not a typedef or
-specialisation of [[core-data-model/multi-map|multiMap]] — though a MapVec can be
+specialisation of [multiMap](./multi-map.md) — though a MapVec can be
 converted to a multiMap in which every entry has the same size `M`. Used when the
 structural arity is uniform across the entire domain.
 
@@ -49,9 +49,9 @@ uniform-arity connectivity.
 ## Formal Definition
 
 $M : D \to U^M$, where $M \ge 1$ is a compile-time integer constant and $U$ is the
-[[core-data-model/entity|Entity Universe]].
+[Entity Universe](./entity.md).
 
 ---
 
-*See also:* [[core-data-model/map|Map]], [[core-data-model/multi-map|multiMap]],
-[[core-data-model/relation|Relation]]
+*See also:* [Map](./map.md), [multiMap](./multi-map.md),
+[Relation](./relation.md)

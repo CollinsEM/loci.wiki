@@ -73,6 +73,6 @@ $rule pointwise(qdot <- conductivity, grads_f(temperature), area) {
 
 ---
 
-*See also:* [[fvm/mesh-topology|Mesh Topology]],
-[[fvm/gradients|Spatial Gradients]],
-[[core-data-model/vector3d|vector3d\<T\>]]
+*See also:* [Mesh Topology](./mesh-topology.md),
+[Spatial Gradients](./gradients.md),
+[vector3d\<T\>](../core-data-model/vector3d.md)

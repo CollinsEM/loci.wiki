@@ -16,11 +16,11 @@ consisting of three parts:
    input values to the output value.
 
 Rules are referentially transparent with respect to the
-[[program-lifecycle/fact-db|fact database]]: the output is determined entirely by the
+[fact database](../program-lifecycle/fact-db.md): the output is determined entirely by the
 declared inputs. This property enables automatic dependency-graph construction and safe
 parallel execution.
 
-Rules are written using the [[source-language/dollar-rule|$rule]] source syntax. The
+Rules are written using the [$rule](../source-language/dollar-rule.md) source syntax. The
 Loci preprocessor expands this into C++ class definitions and rule registration calls
 transparently.
 
@@ -37,18 +37,18 @@ by map-reachability.
 
 | Type | Purpose |
 |------|---------|
-| [[rule-system/pointwise-rule|pointwise]] | Independent per-entity computation |
-| [[rule-system/singleton-rule|singleton]] | Compute a `param` from other `param` values |
-| [[rule-system/unit-rule|unit]] | Initialise a reduction accumulator |
-| [[rule-system/apply-rule|apply]] | Transform-reduce over an entity domain |
-| [[rule-system/default-rule|default]] | Assign a `param` its default value at startup |
-| [[rule-system/optional-rule|optional]] | Declare an optional `param` variable |
-| [[rule-system/build-rule|build]] | Set initial value for an iterative loop variable |
-| [[rule-system/advance-rule|advance]] | Advance an iterative loop variable by one step |
-| [[rule-system/collapse-rule|collapse]] | Extract the final value from a completed loop |
-| [[rule-system/parametric-rule|parametric]] | Generic rule instantiated by substitution |
+| [pointwise](./pointwise-rule.md) | Independent per-entity computation |
+| [singleton](./singleton-rule.md) | Compute a `param` from other `param` values |
+| [unit](./unit-rule.md) | Initialise a reduction accumulator |
+| [apply](./apply-rule.md) | Transform-reduce over an entity domain |
+| [default](./default-rule.md) | Assign a `param` its default value at startup |
+| [optional](./optional-rule.md) | Declare an optional `param` variable |
+| [build](./build-rule.md) | Set initial value for an iterative loop variable |
+| [advance](./advance-rule.md) | Advance an iterative loop variable by one step |
+| [collapse](./collapse-rule.md) | Extract the final value from a completed loop |
+| [parametric](./parametric-rule.md) | Generic rule instantiated by substitution |
 
 ---
 
-*See also:* [[source-language/dollar-rule|$rule syntax]],
-[[scheduling/dependency-graph|Dependency Graph]]
+*See also:* [$rule syntax](../source-language/dollar-rule.md),
+[Dependency Graph](../scheduling/dependency-graph.md)

@@ -9,7 +9,7 @@ audience: both
 
 **Promote** is a scheduler-internal operation, inserted automatically into the
 execution schedule, that makes a stationary (non-iterated) variable available within
-an [[rule-system/iterative-loop|iterative loop]].
+an [iterative loop](../rule-system/iterative-loop.md).
 
 For example, if a mesh connectivity map `cr` is computed once before the loop begins,
 a promote step creates `cr{n}` as an alias to `cr`, allowing rules inside the loop to
@@ -23,5 +23,5 @@ precise rules governing promote belong to the Loci Runtime Specification.
 
 ---
 
-*See also:* [[scheduling/generalize|generalize]],
-[[rule-system/iterative-loop|Iterative Loop]], [[scheduling/scheduler|Scheduler]]
+*See also:* [generalize](./generalize.md),
+[Iterative Loop](../rule-system/iterative-loop.md), [Scheduler](./scheduler.md)

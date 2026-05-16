@@ -7,9 +7,9 @@ status: normative
 # Collapse Rule
 
 A **collapse rule** extracts the final value from a completed
-[[rule-system/iterative-loop|iterative loop]], producing an output variable without a
+[iterative loop](./iterative-loop.md), producing an output variable without a
 time-level annotation (a stationary output) from an iterated input. A collapse rule is
-identified by the presence of a [[rule-system/conditional|conditional]] clause that
+identified by the presence of a [conditional](./conditional.md) clause that
 gates its execution.
 
 The collapse rule fires — and the iteration terminates — when the conditional evaluates
@@ -28,14 +28,14 @@ $rule pointwise(solution <- Q{n}),
 ## Role in the Iterative Loop
 
 The collapse rule is the exit gate of the
-[[rule-system/iterative-loop|iterative loop]]. The
-[[scheduling/scheduler|scheduler]] recognises the
-[[rule-system/build-rule|build]] / [[rule-system/advance-rule|advance]] / collapse
+[iterative loop](./iterative-loop.md). The
+[scheduler](../scheduling/scheduler.md) recognises the
+[build](./build-rule.md) / [advance](./advance-rule.md) / collapse
 pattern and constructs the loop structure accordingly.
 
 ---
 
-*See also:* [[rule-system/build-rule|Build Rule]],
-[[rule-system/advance-rule|Advance Rule]],
-[[rule-system/conditional|Conditional]],
-[[rule-system/iterative-loop|Iterative Loop]]
+*See also:* [Build Rule](./build-rule.md),
+[Advance Rule](./advance-rule.md),
+[Conditional](./conditional.md),
+[Iterative Loop](./iterative-loop.md)

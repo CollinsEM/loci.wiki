@@ -6,9 +6,9 @@ status: normative
 
 # param
 
-A **param** is a process-replicated, globally-consistent [[core-data-model/relation|Relation]]
+A **param** is a process-replicated, globally-consistent [Relation](./relation.md)
 whose domain is either the universal entity set or a named constraint-defined subset of
-entities. Unlike a [[core-data-model/store|store]], a param holds a *single value per
+entities. Unlike a [store](./store.md), a param holds a *single value per
 process* — it does not vary per entity within its domain. Every process whose entity set
 intersects the param's domain holds an identical, synchronised copy of the value.
 
@@ -28,14 +28,14 @@ participate in owning and synchronising the param.
 params are mutable, but only through the following four mechanisms, in order of
 precedence at startup:
 
-1. **[[rule-system/default-rule|default rule]]** — assigns an initial value; may be
+1. **[default rule](../rule-system/default-rule.md)** — assigns an initial value; may be
    overridden by the `.vars` file.
-2. **[[rule-system/optional-rule|optional rule]]** — reserves the variable; populated
+2. **[optional rule](../rule-system/optional-rule.md)** — reserves the variable; populated
    by the `.vars` file if present, otherwise the variable and all rules depending on it
    are pruned from the schedule.
-3. **[[rule-system/singleton-rule|singleton rule]]** — computes a new param value from
+3. **[singleton rule](../rule-system/singleton-rule.md)** — computes a new param value from
    other param values during schedule execution.
-4. **Reduction** ([[rule-system/unit-rule|unit]] + [[rule-system/apply-rule|apply]] rules)
+4. **Reduction** ([unit](../rule-system/unit-rule.md) + [apply](../rule-system/apply-rule.md) rules)
    — accumulates per-entity contributions into a param value via an associative operator.
 
 ## Consistency Guarantee
@@ -64,5 +64,5 @@ that $P$ takes a single value shared by all processes owning any entity $e \in D
 
 ---
 
-*See also:* [[core-data-model/blackbox|blackbox]], [[core-data-model/store|store]],
-[[core-data-model/constraint|constraint]], [[rule-system/prelude-block|Prelude Block]]
+*See also:* [blackbox](./blackbox.md), [store](./store.md),
+[constraint](./constraint.md), [Prelude Block](../rule-system/prelude-block.md)

@@ -62,7 +62,7 @@ $rule pointwise(deltaQ <- petscScalarSolve(heat)) {
 
 Solves a block system per cell where the block size equals `X_B.vecSize()`.
 `X_B` is `storeVec<real>`, `X_D`/`X_L`/`X_U` are `storeMat<real>` (n×n
-square matrices — see [[core-data-model/store-mat|storeMat]]).
+square matrices — see [storeMat](../core-data-model/store-mat.md)).
 
 ### `petscBlockedSSolve(X)` — Blocked Equation Solver (single-precision Jacobian)
 
@@ -94,6 +94,6 @@ $type state_U storeMat<real> ;
 
 ---
 
-*See also:* [[fvm/mesh-topology|Mesh Topology (lower/upper maps)]],
-[[core-data-model/store-mat|storeMat]],
-[[core-data-model/store-vec|storeVec]]
+*See also:* [Mesh Topology (lower/upper maps)](./mesh-topology.md),
+[storeMat](../core-data-model/store-mat.md),
+[storeVec](../core-data-model/store-vec.md)

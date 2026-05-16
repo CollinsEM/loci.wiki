@@ -107,7 +107,7 @@ declarations from included files are not re-emitted in the output.
 
 Code inside a `$[Once] { ... }` block is emitted only once per translation unit,
 regardless of how many times the enclosing header is included. See
-[[source-language/dollar-once|$[Once]]].
+[$[Once](./dollar-once.md)].
 
 ---
 
@@ -133,8 +133,8 @@ All of those responsibilities belong to the runtime.
 
 ---
 
-*See also:* [[source-language/dollar-type|$type]],
-[[source-language/dollar-include|$include]],
-[[source-language/dollar-rule|$rule syntax]],
-[[source-language/dollar-once|$[Once]]],
-[[program-lifecycle/global-rule-list|global_rule_list]]
+*See also:* [$type](./dollar-type.md),
+[$include](./dollar-include.md),
+[$rule syntax](./dollar-rule.md),
+[$[Once](./dollar-once.md)],
+[global_rule_list](../program-lifecycle/global-rule-list.md)

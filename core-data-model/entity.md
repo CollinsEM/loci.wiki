@@ -9,9 +9,9 @@ status: normative
 An **Entity** is the fundamental unit of identity in a Loci application: an abstract,
 opaque identifier representing a discrete element of the problem domain (mesh node,
 face, cell, particle, etc.). Entities carry no intrinsic type or data. Identity is
-conferred entirely by the [[core-data-model/relation|Relations]] (attributes and
+conferred entirely by the [Relations](./relation.md) (attributes and
 connectivity) defined over them and by membership in named
-[[core-data-model/entity-set|EntitySets]].
+[EntitySets](./entity-set.md).
 
 ## Representation
 
@@ -42,5 +42,5 @@ redistribution are invisible at the application level.
 
 ---
 
-*See also:* [[core-data-model/entity-set|EntitySet]], [[core-data-model/relation|Relation]],
-[[program-lifecycle/get-allocation|get_allocation]]
+*See also:* [EntitySet](./entity-set.md), [Relation](./relation.md),
+[get_allocation](../program-lifecycle/get-allocation.md)

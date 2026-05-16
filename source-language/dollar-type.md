@@ -35,7 +35,7 @@ where `containerType` is one of: `store<T>`, `param<T>`, `Map`, `multiMap`, `Map
 ## Sharing Types Across Files
 
 `$type` declarations are typically placed in `.lh` header files and shared via
-[[source-language/dollar-include|$include]]:
+[$include](./dollar-include.md):
 
 ```cpp
 $include "flowvars.lh"   // brings in $type declarations for all flow variables
@@ -43,5 +43,5 @@ $include "flowvars.lh"   // brings in $type declarations for all flow variables
 
 ---
 
-*See also:* [[source-language/dollar-include|$include]],
-[[source-language/dollar-rule|$rule syntax]]
+*See also:* [$include](./dollar-include.md),
+[$rule syntax](./dollar-rule.md)

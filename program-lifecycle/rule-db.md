@@ -8,12 +8,12 @@ audience: both
 # rule_db
 
 The **`rule_db`** is the programmatic object that holds the complete set of rules
-available to the [[scheduling/scheduler|scheduler]] for a given
-[[program-lifecycle/make-query|makeQuery]] invocation. It is constructed in `main()`
+available to the [scheduler](../scheduling/scheduler.md) for a given
+[makeQuery](./make-query.md) invocation. It is constructed in `main()`
 by the application developer and populated via two mechanisms:
 
 1. **`rdb.add_rules(global_rule_list)`** — transfers all statically-registered rules
-   from [[program-lifecycle/global-rule-list|global_rule_list]] into the `rule_db`.
+   from [global_rule_list](./global-rule-list.md) into the `rule_db`.
 2. **`Loci::load_module("name", rdb)`** — loads a named shared library module and adds
    its rules to the `rule_db`.
 
@@ -32,6 +32,6 @@ Loci::load_module("fvm", rdb) ;    // dynamic rules from shared library
 
 ---
 
-*See also:* [[program-lifecycle/global-rule-list|global_rule_list]],
-[[program-lifecycle/load-module|Loci::load_module]],
-[[program-lifecycle/make-query|Loci::makeQuery]]
+*See also:* [global_rule_list](./global-rule-list.md),
+[Loci::load_module](./load-module.md),
+[Loci::makeQuery](./make-query.md)

@@ -7,7 +7,7 @@ status: normative
 # Constraint Rule
 
 A **constraint rule** is a rule that *produces* one or more
-[[core-data-model/constraint|constraint]] values at runtime rather than merely
+[constraint](../core-data-model/constraint.md) values at runtime rather than merely
 consuming them as a filter. The computed constraints are added to the fact database
 and can then be referenced by other rules as domain restrictions.
 
@@ -19,7 +19,7 @@ physical models or numerical options based on a runtime parameter.
 Most constraints are established statically in the fact database before `makeQuery`
 is called (e.g., `geom_cells`, `boundary_faces`). A constraint rule covers the case
 where the effective entity domain of a group of rules cannot be determined until a
-[[core-data-model/param|param]] value is read — typically from the `.vars` file.
+[param](../core-data-model/param.md) value is read — typically from the `.vars` file.
 
 ## Pattern
 
@@ -75,7 +75,7 @@ produce the constraints that filter clauses consume.
 
 ---
 
-*See also:* [[core-data-model/constraint|constraint]],
-[[rule-system/singleton-rule|Singleton Rule]],
-[[rule-system/optional-rule|Optional Rule]],
-[[program-lifecycle/vars-file|.vars File Format]]
+*See also:* [constraint](../core-data-model/constraint.md),
+[Singleton Rule](./singleton-rule.md),
+[Optional Rule](./optional-rule.md),
+[.vars File Format](../program-lifecycle/vars-file.md)

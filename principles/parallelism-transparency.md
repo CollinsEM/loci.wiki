@@ -16,8 +16,8 @@ process count.
 
 ## Sole Exception
 
-[[core-data-model/blackbox|blackbox]] is an explicit opt-out. A `blackbox`
-variable is dependency-tracked like a [[core-data-model/param|param]] but its
+[blackbox](../core-data-model/blackbox.md) is an explicit opt-out. A `blackbox`
+variable is dependency-tracked like a [param](../core-data-model/param.md) but its
 internal state is opaque to the runtime. The runtime may not inspect, partition,
 or communicate `blackbox` contents. This escape hatch exists for integration with
 third-party libraries that manage their own parallel state.
@@ -32,5 +32,5 @@ third-party libraries that manage their own parallel state.
 
 ---
 
-*See also:* [[principles/separation-of-concerns|Separation of Concerns]],
-[[core-data-model/blackbox|blackbox]]
+*See also:* [Separation of Concerns](./separation-of-concerns.md),
+[blackbox](../core-data-model/blackbox.md)

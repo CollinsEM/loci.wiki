@@ -12,7 +12,7 @@ implementation of the Loci framework's preprocessor, scheduler, and parallel
 execution backend. The normative reference implementation is `loci-4.1.2` (LGPLv3).
 
 A conforming runtime must honour every behavioural guarantee stated in the
-[[index|Application Developer Reference]] as observable from application code. The
+[Application Developer Reference](../index.md) as observable from application code. The
 pages in this section define *how* those guarantees must be implemented.
 
 ---
@@ -40,24 +40,35 @@ the application programmer's perspective. The runtime specification defines the
 
 Concepts that appear in both documents:
 
-- [[principles/parallelism-transparency|Parallelism Transparency]] — the invariant
+- [Parallelism Transparency](../principles/parallelism-transparency.md) — the invariant
   any conforming runtime must guarantee
-- [[principles/static-schedule|Static Schedule]] — schedule construction timing
+- [Static Schedule](../principles/static-schedule.md) — schedule construction timing
   requirements
-- [[scheduling/scheduler|Scheduler]] — observable schedule construction sequence
-- [[scheduling/promote|promote]] and [[scheduling/generalize|generalize]] — mandatory
+- [Scheduler](../scheduling/scheduler.md) — observable schedule construction sequence
+- [promote](../scheduling/promote.md) and [generalize](../scheduling/generalize.md) — mandatory
   internal operations
-- [[distributed-execution/ghost-entity|Ghost Entities]] and
-  [[distributed-execution/halo-exchange|Halo Exchange]] — parallel communication obligations
-- [[source-language/lpp|lpp]] — preprocessor interface and flag semantics
+- [Ghost Entities](../distributed-execution/ghost-entity.md) and
+  [Halo Exchange](../distributed-execution/halo-exchange.md) — parallel communication obligations
+- [lpp](../source-language/lpp.md) — preprocessor interface and flag semantics
 
 ## Contents
 
-- [[runtime/rule-class-interface|C++ Rule Class Interface]] — base classes and
+- [C++ Rule Class Interface](./rule-class-interface.md) — base classes and
   registration for each rule type
-- [[runtime/rule-registration|Rule Registration Mechanism]] — `register_rule<T>`
+- [Rule Registration Mechanism](./rule-registration.md) — `register_rule<T>`
   and the global rule list
-- [[runtime/scheduler-algorithm|Scheduler Algorithm]] — dependency graph generation,
+- [Scheduler Algorithm](./scheduler-algorithm.md) — dependency graph generation,
   iteration instantiation, volatile/static fact analysis
-- [[runtime/lpp-conformance|lpp Conformance Obligations]] — what a conforming
+- [lpp Conformance Obligations](./lpp-conformance.md) — what a conforming
   preprocessor must produce for each source construct
+
+
+```{toctree}
+:hidden:
+:maxdepth: 1
+
+lpp-conformance
+rule-class-interface
+rule-registration
+scheduler-algorithm
+```

@@ -7,8 +7,8 @@ status: normative
 # Default Rule
 
 A **default rule** is an initialisation-phase rule that allocates a named
-[[core-data-model/param|param]] variable, assigns it a prescribed default value, and
-registers it in the [[program-lifecycle/fact-db|fact database]] at startup — before
+[param](../core-data-model/param.md) variable, assigns it a prescribed default value, and
+registers it in the [fact database](../program-lifecycle/fact-db.md) at startup — before
 schedule construction begins. The default value may subsequently be overridden by a
 value specified in the `.vars` file.
 
@@ -27,10 +27,10 @@ $rule default(nu) {
 - The default value is applied first; any matching entry in the `.vars` file then
   overrides it.
 - Declaring a `default` rule makes the variable *always present* in the fact database
-  (unlike [[rule-system/optional-rule|optional rules]]). Dependent rules are never pruned
+  (unlike [optional rules](./optional-rule.md)). Dependent rules are never pruned
   due to this variable being absent.
 
 ---
 
-*See also:* [[rule-system/optional-rule|Optional Rule]], [[core-data-model/param|param]],
-[[program-lifecycle/read-vars|read_vars]]
+*See also:* [Optional Rule](./optional-rule.md), [param](../core-data-model/param.md),
+[read_vars](../program-lifecycle/read-vars.md)

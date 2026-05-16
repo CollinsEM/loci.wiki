@@ -67,6 +67,6 @@ nodes. `option(disable_threading)` is required because `hdf5CreateFile` and
 
 ---
 
-*See also:* [[fvm/gradients|Spatial Gradients]],
-[[program-lifecycle/hdf5-io|HDF5 I/O]],
-[[rule-system/output|OUTPUT]]
+*See also:* [Spatial Gradients](./gradients.md),
+[HDF5 I/O](../program-lifecycle/hdf5-io.md),
+[OUTPUT](../rule-system/output.md)

@@ -56,5 +56,5 @@ supply them.
 
 ---
 
-*See also:* [[core-data-model/relation|Relation]], [[core-data-model/store|store]],
-[[core-data-model/param|param]]
+*See also:* [Relation](./relation.md), [store](./store.md),
+[param](./param.md)

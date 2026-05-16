@@ -7,12 +7,12 @@ status: normative
 # vector2d\<T\>
 
 **`vector2d<T>`** is a two-component mathematical vector with members `x`, `y` of type
-`T`. It is the 2-D analogue of [[core-data-model/vector3d|vector3d]] and shares the same
+`T`. It is the 2-D analogue of [vector3d](./vector3d.md) and shares the same
 interface, with one important difference: the `cross` product of two 2-D vectors returns
 a **scalar** (the z-component of the equivalent 3-D cross product) rather than a vector.
 
 Like `vector3d`, it is a first-class Loci value type with a predefined
-`IDENTITY_CONVERTER` [[core-data-model/data-schema-traits|data_schema_traits]]
+`IDENTITY_CONVERTER` [data_schema_traits](./data-schema-traits.md)
 specialisation.
 
 ## Construction
@@ -35,7 +35,7 @@ double v0 = $vel2d[0] ;
 
 ## Arithmetic
 
-Identical to [[core-data-model/vector3d|vector3d]]: component-wise `+`, `-`, scalar `*`
+Identical to [vector3d](./vector3d.md): component-wise `+`, `-`, scalar `*`
 and `/`, in-place forms, and negation.
 
 ## Free Functions
@@ -50,5 +50,5 @@ double n = norm(v) ;         // Euclidean norm → scalar
 
 ---
 
-*See also:* [[core-data-model/vector3d|vector3d]], [[core-data-model/array|Array]],
-[[core-data-model/store|store]], [[core-data-model/data-schema-traits|data_schema_traits]]
+*See also:* [vector3d](./vector3d.md), [Array](./array.md),
+[store](./store.md), [data_schema_traits](./data-schema-traits.md)

@@ -8,7 +8,7 @@ status: normative
 
 **`Loci::load_module`** loads a named Loci module — a shared library containing a set
 of rules compiled independently of the main executable — and adds its rules to a
-provided [[program-lifecycle/rule-db|rule_db]]. It is the normative interface for
+provided [rule_db](./rule-db.md). It is the normative interface for
 dynamic rule loading.
 
 ```cpp
@@ -25,9 +25,9 @@ provided by the named module are available in `rdb` for schedule construction.
 The `fvm` module is the standard finite-volume module provided with the Loci
 distribution. It supplies rules for grid metrics, spatial gradients, face
 extrapolations, nodal interpolations, and linear system solvers. Its services are
-described in the [[fvm/index|FVM Module]] section of this reference.
+described in the [FVM Module](../fvm/index.md) section of this reference.
 
 ---
 
-*See also:* [[program-lifecycle/rule-db|rule_db]],
-[[program-lifecycle/global-rule-list|global_rule_list]]
+*See also:* [rule_db](./rule-db.md),
+[global_rule_list](./global-rule-list.md)

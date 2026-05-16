@@ -6,9 +6,9 @@ status: normative
 
 # get_allocation
 
-**`get_allocation(n)`** is a method of [[program-lifecycle/fact-db|fact_db]] that
-allocates `n` fresh [[core-data-model/entity|entity]] identifiers guaranteed to be
-unique within the fact database. It returns an [[core-data-model/entity-set|EntitySet]]
+**`get_allocation(n)`** is a method of [fact_db](./fact-db.md) that
+allocates `n` fresh [entity](../core-data-model/entity.md) identifiers guaranteed to be
+unique within the fact database. It returns an [EntitySet](../core-data-model/entity-set.md)
 containing exactly `n` entity labels that have not previously been allocated.
 
 `get_allocation` is the normative mechanism for introducing new entities into the Loci
@@ -26,5 +26,5 @@ entitySet cells = facts.get_allocation(N) ;
 
 ---
 
-*See also:* [[program-lifecycle/fact-db|fact_db]], [[core-data-model/entity|Entity]],
-[[core-data-model/entity-set|EntitySet]]
+*See also:* [fact_db](./fact-db.md), [Entity](../core-data-model/entity.md),
+[EntitySet](../core-data-model/entity-set.md)

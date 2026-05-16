@@ -39,5 +39,5 @@ summary at startup).
 
 ---
 
-*See also:* [[source-language/dollar-rule|$rule syntax]],
-[[source-language/debugout|Loci::debugout]]
+*See also:* [$rule syntax](./dollar-rule.md),
+[Loci::debugout](./debugout.md)

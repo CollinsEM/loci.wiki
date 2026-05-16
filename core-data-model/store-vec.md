@@ -6,11 +6,11 @@ status: normative
 
 # storeVec
 
-A **storeVec** is a [[core-data-model/relation|Relation]] in which each entity maps to
+A **storeVec** is a [Relation](./relation.md) in which each entity maps to
 a one-dimensional array of `n` values of element type `T`. The array length `n` is
 uniform across all entities in the domain and is set at runtime before any values are
 written, using the `setVecSize()` method — typically called in a
-[[rule-system/prelude-block|prelude block]].
+[prelude block](../rule-system/prelude-block.md).
 
 ## Distinction from `store<vect3d>`
 
@@ -64,5 +64,5 @@ prelude {
 
 ---
 
-*See also:* [[core-data-model/store|store]], [[core-data-model/store-mat|storeMat]],
-[[rule-system/prelude-block|Prelude Block]], [[core-data-model/relation|Relation]]
+*See also:* [store](./store.md), [storeMat](./store-mat.md),
+[Prelude Block](../rule-system/prelude-block.md), [Relation](./relation.md)
